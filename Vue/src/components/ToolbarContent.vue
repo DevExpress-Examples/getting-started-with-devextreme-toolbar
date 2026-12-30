@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import 'devextreme/dist/css/dx.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import DxToolbar, { DxItem } from 'devextreme-vue/toolbar';
 import type { DxToolbarTypes } from 'devextreme-vue/toolbar';
 import type { DxButtonTypes } from 'devextreme-vue/button';
