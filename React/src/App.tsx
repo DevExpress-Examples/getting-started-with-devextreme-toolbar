@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import Toolbar, { Item } from 'devextreme-react/toolbar';
 import type { ToolbarTypes } from 'devextreme-react/toolbar';
 import type { ButtonTypes } from 'devextreme-react/button';
