@@ -1,18 +1,17 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import notify from 'devextreme/ui/notify';
-import { DxButtonTypes } from 'devextreme-angular/ui/button';
-import { DxTextBoxTypes } from 'devextreme-angular/ui/text-box';
+import { DxToolbarModule } from 'devextreme-angular';
+import type { DxButtonTypes } from 'devextreme-angular/ui/button';
+import type { DxTextBoxTypes } from 'devextreme-angular/ui/text-box';
 
 type ToolbarButtonOptions = DxButtonTypes.Properties;
 type SearchBoxOptions = DxTextBoxTypes.Properties;
 
-import { DxToolbarModule } from 'devextreme-angular/ui/toolbar';
 
 @Component({
     selector: 'app-root',
     imports: [DxToolbarModule],
     templateUrl: './app.component.html',
-    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./app.component.scss'],
 })
 export class AppComponent {
